@@ -25,7 +25,7 @@ app.get("/hi", (req, res) => {
     });
 });
 
-app.get("/health-a", (req, res) => {
+app.get("/health-ab", (req, res) => {
     res.json({
         status: "OK",
         time: new Date()
