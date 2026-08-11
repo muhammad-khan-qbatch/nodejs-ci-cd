@@ -4,7 +4,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-app.get("/x", (req, res) => {
+app.get("/xyz", (req, res) => {
     res.json({
         message: "Welcome to the Node.js CI/CD demo!",
         time: new Date()
